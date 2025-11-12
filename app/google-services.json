@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1085408768941",
+    "firebase_url": "https://shopkart-d0c9f-default-rtdb.firebaseio.com",
+    "project_id": "shopkart-d0c9f",
+    "storage_bucket": "shopkart-d0c9f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085408768941:android:a46b7000416d178d2e6724",
+        "android_client_info": {
+          "package_name": "com.shoppy.shopkart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1085408768941-5rsd1ks0kvc3684aogkea7sbvomd9iv4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_MrI3n4qxAh08MWWCKu-OV_5Pjo2i-ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1085408768941-5rsd1ks0kvc3684aogkea7sbvomd9iv4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
